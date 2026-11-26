@@ -284,7 +284,8 @@ resource "google_compute_url_map" "external_url_map" {
   lifecycle {
     ignore_changes = [
       host_rule,
-      path_matcher
+      path_matcher,
+      rule
     ]
   }
 }
@@ -298,7 +299,8 @@ resource "google_compute_region_url_map" "internal_url_map" {
   lifecycle {
     ignore_changes = [
       host_rule,
-      path_matcher
+      path_matcher,
+      rule
     ]
   }
 }
